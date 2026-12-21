@@ -1,92 +1,74 @@
-<div align="center">
+<div align="left">
   
-# 👋 Hi, It's Amir;
+# Hi, It's Amir;
 
-### A Software Engineer
-
-<p align="center">
-  <a href="mailto:amirwebd3v@gmail.com"><img src="https://img.shields.io/badge/Email-amirwebd3v@gmail.com-blue?style=flat-square&logo=gmail"></a>
- 
-</p>
+#### Current Software Engineer, Future Security Engineer
 
 </div>
 
 ---
 
-## 🚀 About Me
+## About Me
 
-I'm a passionate Software Engineer based in **Germany** 🇩🇪, specializing in building modern, secure and scalable web applications using AI Agents. I believe in the power of clean code, continuous learning, and collaborative development.
+I love building tools, even without tools! :)
 
-- 🔭 Working with **React**, **Python**, **Nuxt**
-- 💡 Strong advocate for **TypeScript** and type-safe development
-- 🤝 Open to collaborating on innovative and impactful projects
+My workflow:
+🧠 Learn → 📝 Plan → 🏗️ Build → 🛡️ Secure → 🔍 Test → 🚀 Deploy → ♻️ Repeat
+
+
+Dear AI and Me 🤝
+
+- It leads when we build; I lead when we plan.
+- I keep it on track and remind it of its role.
+- I value its assistance; it follows my direction.
+- My trust lasts as long as it keeps questioning, answering, and improving.
 
 ---
 
-## 🛠️ Tech Stack
-
-### Frontend Core
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![Astro](https://img.shields.io/badge/Astro-%23FF5D01.svg?style=for-the-badge&logo=astro&logoColor=white)
-![Nuxt.js](https://img.shields.io/badge/Nuxt.js-%23000000.svg?style=for-the-badge&logo=nuxt.js&logoColor=white)
-![Vuetify](https://img.shields.io/badge/Vuetify-%231867C0.svg?style=for-the-badge&logo=vuetify&logoColor=white)
-![Pinia](https://img.shields.io/badge/Pinia-%23FFD859.svg?style=for-the-badge&logo=vuedotjs&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-%25AAD859.svg?style=for-the-badge&logo=vite&logoColor=purple)
-
-### UI & Styling
-![TailwindCSS](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Shadcn/ui](https://img.shields.io/badge/Shadcn/ui-%23000000.svg?style=for-the-badge&logo=shadcnui&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-### Database & Backend
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300758F.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
+![ClickUp](https://img.shields.io/badge/ClickUp-000000?style=flat-square&logo=clickup&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-000000?style=flat-square&logo=figma&logoColor=white)
+![Mermaid](https://img.shields.io/badge/Mermaid-000000?style=flat-square&logo=mermaid&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-000000?style=flat-square&logo=vuedotjs&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt-000000?style=flat-square&logo=nuxt&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-000000?style=flat-square&logo=astro&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=white)
+![Pinia](https://img.shields.io/badge/Pinia-000000?style=flat-square&logo=vuedotjs&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-000000?style=flat-square&logo=redis&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-000000?style=flat-square&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-000000?style=flat-square&logo=postman&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-000000?style=flat-square&logo=openapiinitiative&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
+![Dependabot](https://img.shields.io/badge/Dependabot-000000?style=flat-square&logo=dependabot&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-000000?style=flat-square&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-000000?style=flat-square&logo=playwright&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-000000?style=flat-square&logo=eslint&logoColor=white)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-000000?style=flat-square&logo=lighthouse&logoColor=white)
+![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000000?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-000000?style=flat-square&logo=cloudflare&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white)
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
-<div align="center">
+<div align="left">
 
-  <img src="https://streak-stats.demolab.com?user=amirwebd3v&theme=radical&hide_border=true&background=0D1117&ring=e05397&fire=e05397&currStreakLabel=e05397" />
+ <img src="https://streak-stats.demolab.com?user=amirwebd3v&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF&stroke=FFFFFF" />
 
+<img src="https://github-readme-stats-phi-azure.vercel.app/api?username=amirwebd3v&show_icons=true&count_private=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&border_color=FFFFFF" height="200" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-stats-phi-azure.vercel.app/api?username=amirwebd3v&show_icons=true&count_private=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=e05397&icon_color=e05397" height="170" />
-
-
-
-
-
-</div>
-
 
 ---
-
-## 🤝 Let's Connect!
-
-I'm always interested in connecting with fellow developers and exploring collaboration opportunities. Feel free to reach out if you want to:
-
-- 💬 Discuss software development and AI
-- 🚀 Collaborate on innovative projects
-- 🎯 Share knowledge and best practices
-- 📧 Just say hi!
-
-<div align="center">
-  
-**📫 Reach me at:** [amirwebd3v@gmail.com](mailto:amirwebd3v@gmail.com)
-
----
-
-⭐️ *"Great things are built one commit at a time"*
-
+<div align="right">
+  <strong><em>Develop. Design. Defend.</em></strong>
 </div>
