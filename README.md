@@ -62,7 +62,9 @@ Dear AI and Me 🤝
 
 <div align="left">
 
- <img src="https://streak-stats.demolab.com?user=amirwebd3v&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF&stroke=FFFFFF" />
+ <img src="https://github-readme-streak-stats.herokuapp.com?user=amirwebd3v&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF&stroke=FFFFFF" />
+
+
 
 <img src="https://github-readme-stats-phi-azure.vercel.app/api?username=amirwebd3v&show_icons=true&count_private=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&border_color=FFFFFF" height="200" />
 </div>
