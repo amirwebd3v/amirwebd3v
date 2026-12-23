@@ -10,7 +10,7 @@
 
 ## About Me
 
-I love building tools, even without tools! :)
+I love building things, with the right tools! :)
 
 My workflow:
 🧠 Learn → 📝 Plan → 🏗️ Build → 🛡️ Secure → 🔍 Test → 🚀 Deploy → ♻️ Repeat
