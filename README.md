@@ -25,10 +25,6 @@ Dear AI and Me 🤝
 
 ---
 
-![ClickUp](https://img.shields.io/badge/ClickUp-000000?style=flat-square&logo=clickup&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-000000?style=flat-square&logo=figma&logoColor=white)
-![Mermaid](https://img.shields.io/badge/Mermaid-000000?style=flat-square&logo=mermaid&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
 ![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white)
@@ -45,12 +41,9 @@ Dear AI and Me 🤝
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-000000?style=flat-square&logo=openapiinitiative&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white)
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
-![Dependabot](https://img.shields.io/badge/Dependabot-000000?style=flat-square&logo=dependabot&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-000000?style=flat-square&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-000000?style=flat-square&logo=playwright&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-000000?style=flat-square&logo=eslint&logoColor=white)
 ![Lighthouse](https://img.shields.io/badge/Lighthouse-000000?style=flat-square&logo=lighthouse&logoColor=white)
-![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000000?style=flat-square&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white)
